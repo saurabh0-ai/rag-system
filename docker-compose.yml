@@ -1,0 +1,8 @@
+services:
+  finance-rag:
+    build: .
+    container_name: finance-rag-bot
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
